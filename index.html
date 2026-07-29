@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>묵찌빠 (가위바위보) - 터치 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>묵찌빠</h1>
+    <p class="subtitle">버튼을 터치해 움직임을 내세요. 컴퓨터가 무작위로 내고 승패를 알려줍니다.</p>
+
+    <div class="choices">
+      <button class="choice" data-choice="묵">✊<span>묵</span></button>
+      <button class="choice" data-choice="찌">✌️<span>찌</span></button>
+      <button class="choice" data-choice="빠">✋<span>빠</span></button>
+    </div>
+
+    <div class="result">
+      <div id="computer">컴퓨터: —</div>
+      <div id="outcome">결과: —</div>
+    </div>
+
+    <button id="reset" class="small">초기화</button>
+
+    <footer>
+      <small>작성자: kingsmath · 예제 게임</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
